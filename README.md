@@ -40,3 +40,15 @@ The LIF neuron is a fundamental computational model used in Spiking Neural Netwo
 - Implementation on FPGA hardware.
 - Extension to multiple interconnected LIF neurons.
 - Development of more complex Spiking Neural Network architectures.
+- ## Simulation Results
+
+The following waveform demonstrates the behavioural simulation of the Digital LIF Neuron.
+
+![LIF Neuron Simulation Waveform](simulation%20waveform.png)
+
+### Waveform Observations
+
+- Integration: Membrane potential increases from 0 to 30, 60 and 90.
+- Firing: An output spike is generated when the threshold is reached.
+- Reset: Membrane potential returns to zero after firing.
+- Leakage: In the absence of input spikes, membrane potential decreases by 2 units per clock cycle until it reaches zero.
